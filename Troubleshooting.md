@@ -4,7 +4,7 @@
 
 + Check that the plugins have been enabled correctly. Open up the bluestats database, and navigate to the _config table.
 Run the following query to manually enable the plugin.
-++ \`BlueStats_config\` SET \`value\`='["lolmewnStats"]' WHERE \`option\`=\'plugins\' and \`plugin\`='BlueStats'
+_ \`BlueStats_config\` SET \`value\`='["lolmewnStats"]' WHERE \`option\`=\'plugins\' and \`plugin\`='BlueStats'_
 
 + Ensure the database details are correct. Open up the config.php file and check the data is correct. Using MySQL Workbench (or another alternative such as HeidiSQL), use the details from the config.php file to log into your database. This will ensure your database is accepting connections.
 
