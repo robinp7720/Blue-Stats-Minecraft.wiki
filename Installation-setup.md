@@ -21,8 +21,7 @@ Follow the followi8ng instructions to get Bluestats Web GUI setup on your webser
 
 5)  Once you have entered the MySQL details, if for whatever reason they need to be changed, the details can be found in the **config.php** file.
 
-6)  
-BlueStats 3 comes with lolmewnStats and mcmmo plugins included meaning it will work almost out of the box. All YOU have to do is enable them. To enabled them go to the **/admin** directory, log in and go to the BlueStats plugin tab. There you will see an option for "plugins". There set the value to a json array which includes the plugin name. For example, to enable both plugins, put **["lolmewnStats","mcmmo"]**.
+6)  BlueStats 3 comes with lolmewnStats and mcmmo plugins included meaning it will work almost out of the box. All YOU have to do is enable them. To enabled them go to the **/admin** directory, log in and go to the BlueStats plugin tab. There you will see an option for "plugins". There set the value to a json array which includes the plugin name. For example, to enable both plugins, put **["lolmewnStats","mcmmo"]**.
 
 After you have done that, open the BlueStats root directory in your browser, eg "stats.yourdomain.com". This will create the plugin mysql configs. Go to the plugin settings tab in **/admin** and set the mysql configs for the stats databases. 
 7)  That's it! It should start working, but if not, click here to go to the troubleshooting page.
