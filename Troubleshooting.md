@@ -12,3 +12,4 @@ Run the following query to manually enable the plugin.
 
 + If you are having theme issues, open up the Bluestats_config table. Under the themes option, ensure the value is set to "default" **with** the quotes.
 
+If you are having other issues, open an issue and we shall see what we can do.
