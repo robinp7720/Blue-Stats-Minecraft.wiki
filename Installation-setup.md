@@ -19,7 +19,7 @@ Follow the following instructions to get Bluestats Web GUI setup on your webserv
 
 4)  You will be presented with a step by step guide for installing and setting up BlueStats.
 
-5)  Once you have finished the setup, if for whatever reason they need to be changed, the details can be found in the **config.php** file.
+5)  Once you have finished the setup, if for whatever reason they need to be changed, the details can be found in the **config.json** file.
 
 6)  BlueStats 3 comes with lolmewnStats and mcmmo plugins included meaning it will work almost out of the box. All YOU have to do is enable them. To enabled them go to the **/admin** directory, log in and go to the BlueStats plugin tab. There you will see an option for "plugins". There set the value to a json array which includes the plugin name. For example, to enable both plugins, put **["lolmewnStats","mcmmo"]**.
 
