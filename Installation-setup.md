@@ -15,16 +15,10 @@ Follow the following instructions to get Bluestats Web GUI setup on your webserv
 
 2)  Upload the BlueStats files to your web-server. 
 
-3)  Navigate to the **/install** folder where you installed the files in your browser. EG: **yourdomain.com/stats/install**
+3)  Navigate to the **/install** folder where you installed the files in your browser. EG: **yourdomain.com/stats/install**. This willo present you an install guide to setup BlueStats for you with the most essential features which include MySQL details for both BlueStats and lolmewnStats.
 
-4)  You will be presented with a step by step guide for installing and setting up BlueStats.
+4) If you art hosting BlueStats not in the root directory, you will need to change the URLs in the admin panel. Go to /admin to login into the admin panel. The default credentials are "admin" for both the username and password. Then on the bottom of the page you will see a button which says advanced. This will bring you to the advanced admin panel. There, go to BlueStats-Url and change the URL values to reflect those of your site.
 
-5)  Once you have finished the setup, if for whatever reason they need to be changed, the details can be found in the **config.json** file.
-
-6)  BlueStats 3 comes with lolmewnStats and mcmmo plugins included meaning it will work almost out of the box. All YOU have to do is enable them. To enabled them go to the **/admin** directory, log in and go to the BlueStats plugin tab. There you will see an option for "plugins". There set the value to a json array which includes the plugin name. For example, to enable both plugins, put **["lolmewnStats","mcmmo"]**.
-
-After you have done that, open the BlueStats root directory in your browser, eg "stats.yourdomain.com". This will create the plugin mysql configs. Go to the plugin settings tab in **/admin** and set the mysql configs for the stats databases. 
-7)  That's it! It should start working, but if not, click here to go to the troubleshooting page.
-
+5) It is also recommended to change the username and password of the panel. To do this, go to BlueStatsAdmin and enter your new details.
 
 
