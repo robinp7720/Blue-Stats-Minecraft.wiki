@@ -1,15 +1,9 @@
-#Oh no! Its all borked and I have no idea why!
+## URLs are not working properly
+### Apache
+The apache .htaccess file should work out of the box in any root and sub directory of a webserver. If you have problems with url rewriting, it is most likely due to a faulty .htaccess file in a directory above you BlueStats directory. Please note that the .htaccess file provided is only an example and may not work in every situation. Thus, no help will be provided with this this file.To configure the urls, go to the BlueStats-Url plugin in the advanced admin section. There, set the urls too the following:
+`https://www.example.com/pathToStats/{page}/{player}/` for the player url, `https://www.example.com/pathToStats/{page}/` for the default url and `https://www.example.com/pathToStats/ajax/` for the ajax base url.
 
-1) DONT WORRY! All your data is fine, probably. If you are having an issue with BlueStats, follow these steps to ensure everything is configured correctly.
-
-+ Check that the plugins have been enabled correctly. Open up the bluestats database, and navigate to the _config table.
-Run the following query to manually enable the plugin.
- \`BlueStats_config\` SET \`value\`='["query","themeText","lolmewnStats","mcmmo","nameHistory"]' WHERE \`option\`='plugins' and \`plugin\`='BlueStats'_
-
-+ Ensure the database details are correct. Open up the config.php file and check the data is correct. Using MySQL Workbench (or another alternative such as HeidiSQL), use the details from the config.php file to log into your database. This will ensure your database is accepting connections.
-
-+ Check to ensure MySQLnd is installed. If you have no idea what this is, contact your host. They will be able to tell you if it is or not, and will potentially be able to install it for you if not.
-
-+ If you are having theme issues, open up the BlueStats admin panel and go to the advanced section. There open the BlueStats tab and set the theme to material.
-
-If you are having other issues, open an issue and we shall see what we can do.
+If you have not installed BlueStats into the root directory, you must set your URLs to the correct path relative to your installation.
+### Nginx
+As nginx does not support URL rewrites in the same way Apache does, no example host file is provided. This also means the default URLs will als not work. Due to this, you will need to set the URLs to their raw form with variables within the url. To configure the urls, go to the BlueStats-Url plugin in the advanced admin section. There, set the urls too the following:
+`https://www.example.com/pathToStats/?page={page}&id={player}` for the player url, `https://www.example.com/pathToStats/?page={page}` for the default url and `https://www.example.com/pathToStats/ajax/` for the ajax base url.
