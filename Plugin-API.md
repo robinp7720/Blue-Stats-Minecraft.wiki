@@ -1,0 +1,1 @@
+At it's core BlueStats only aggregates data from multiple sources and displays it in a user friendly manner. To support as many minecraft plugins as possible, BlueStats includes a plugin engine to add more plugins to BlueStats.
