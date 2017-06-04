@@ -17,7 +17,7 @@ Follow the following instructions to get Bluestats Web GUI setup on your webserv
 
 3)  Navigate to the **/install** folder where you installed the files in your browser. EG: **yourdomain.com/stats/install**. This willo present you an install guide to setup BlueStats for you with the most essential features which include MySQL details for both BlueStats and lolmewnStats.
 
-4) If you art hosting BlueStats not in the root directory, you will need to change the URLs in the admin panel. Go to /admin to login into the admin panel. The default credentials are "admin" for both the username and password. Then on the bottom of the page you will see a button which says advanced. This will bring you to the advanced admin panel. There, go to BlueStats-Url and change the URL values to reflect those of your site.
+4) If you not hosting BlueStats not in the root directory, you will need to change the URLs in the admin panel. Go to /admin to login into the admin panel. The default credentials are "admin" for both the username and password. Then on the bottom of the page you will see a button which says advanced. This will bring you to the advanced admin panel. There, go to BlueStats-Url and change the URL values to reflect those of your site.
 
 5) It is also recommended to change the username and password of the panel. To do this, go to BlueStatsAdmin and enter your new details.
 
