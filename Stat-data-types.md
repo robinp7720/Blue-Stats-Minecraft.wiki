@@ -1,3 +1,5 @@
+The introduction of stat data types in BlueStats 4 allows for easy plugin creation without the need for special formatting in plugins. It also allows for a consistent formatting of data across different plugins
+
 ## time
 ## date
 ## mob
@@ -5,6 +7,7 @@
 ## death_type
 ## damage_type
 ## move_type
+## weapon_type
 ## world
 ## item_name
 ## item_id
