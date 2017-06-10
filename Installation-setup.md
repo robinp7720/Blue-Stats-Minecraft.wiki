@@ -6,7 +6,7 @@
 
 
 
-#Installation
+# Installation
 Follow the following instructions to get Bluestats Web GUI setup on your webserver.
 
 1)  Download BlueStats Web GUI from 
