@@ -1,6 +1,6 @@
 # Requirements
 + PHP version higher then 5.2
-+ myqlnd
++ mysqlnd
 
 
 
@@ -12,6 +12,8 @@ Follow the following instructions to get Bluestats Web GUI setup on your webserv
 1)  Download BlueStats Web GUI from 
  [here](https://github.com/robinp7720/Blue-Stats-Minecraft/archive/master.zip) to get the latest dev build, or
  [here](https://github.com/robinp7720/Blue-Stats-Minecraft/releases/latest) to get the latest official release.
+
+Latest dev builds are recommended since these include the newest features and security updates. Releases are also not supported. Only the latest dev builds are.
 
 2)  Upload the BlueStats files to your web-server. 
 
