@@ -8,6 +8,7 @@ The introduction of stat data types in BlueStats 4 allows for easy plugin creati
 ## damage_type
 ## move_type
 ## weapon_type
+## weapon_name
 ## world
 ## item_name
 ## item_id
