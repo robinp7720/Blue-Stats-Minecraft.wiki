@@ -3,7 +3,10 @@ The introduction of stat data types in BlueStats 4 allows for easy plugin creati
 ## time
 ## date
 ## mob
-## player
+## player_id
+Player id according to plugin storing it. Will be converted to a player name using plugin getName function from plugin
+## player_uuid
+## player_name
 ## death_type
 ## damage_type
 ## move_type
